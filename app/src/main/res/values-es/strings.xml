@@ -99,7 +99,7 @@
     <string name="text_update_ki2">Actualizar Ki2</string>
     <string name="text_header_new_version">Nueva versión:</string>
     <string name="text_header_details">Detalles:</string>
-    <string name="text_header_release_date">Fecha de lanzamiento:</string>
+    <string name="text_header_release_date">Lanzamiento:</string>
     <string name="text_checking_for_updates">Buscando actualizaciones…</string>
     <string name="text_header_current_version">Versión actual:</string>
     <string name="text_update">Actualizar</string>
@@ -113,7 +113,7 @@
     <string name="text_update_tutorial">Tutorial de actualización</string>
     <string name="text_cancel">Cancelar</string>
     <string name="text_next">Siguiente</string>
-    <string name="text_start_update">Iniciar actualización</string>
+    <string name="text_start_update">Actualizar</string>
     <string name="text_update_restart"><b>Reinicia el Karoo</b> antes de salir a rodar.</string>
     <string name="text_rename">Renombrar</string>
     <string name="text_manage_device">Gestionar dispositivo</string>

@@ -68,6 +68,7 @@ android {
     lint {
         checkAllWarnings true
         enable 'deprecation'
+        error 'MissingTranslation', 'ExtraTranslation'
     }
 
     testOptions {

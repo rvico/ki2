@@ -8,6 +8,9 @@ import android.view.View;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AlertDialog;
+import androidx.appcompat.app.AppCompatDelegate;
+import androidx.core.os.LocaleListCompat;
+import androidx.preference.ListPreference;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
 import androidx.recyclerview.widget.RecyclerView;
@@ -20,6 +23,16 @@ public class GeneralSettingsFragment extends PreferenceFragmentCompat {
     @Override
     public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
         setPreferencesFromResource(R.xml.preferences_general, rootKey);
+
+        // The locale is stored by AppCompat (autoStoreLocales), not in the shared preferences.
+        ListPreference preferenceLanguage = Objects.requireNonNull(findPreference(getString(R.string.preference_language)));
+        LocaleListCompat appLocales = AppCompatDelegate.getApplicationLocales();
+        preferenceLanguage.setValue(appLocales.isEmpty() || appLocales.get(0) == null ? "" : appLocales.get(0).getLanguage());
+        preferenceLanguage.setOnPreferenceChangeListener((preference, newValue) -> {
+            AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags((String) newValue));
+            return true;
+        });
+
         Preference preferenceANTRecording = findPreference(getString(R.string.preference_ant_recording));
         Objects.requireNonNull(preferenceANTRecording).setOnPreferenceChangeListener((preference, newValue) -> {
             if (Objects.equals(newValue, Boolean.TRUE)) {

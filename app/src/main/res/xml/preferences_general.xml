@@ -1,6 +1,18 @@
 <PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
     app:title="@string/category_preference_general_settings">
 
+    <PreferenceCategory app:title="@string/category_preference_language">
+
+        <ListPreference
+            app:entries="@array/preference_titles_language"
+            app:entryValues="@array/preference_values_language"
+            app:key="@string/preference_language"
+            app:persistent="false"
+            app:title="@string/title_preference_language"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
     <PreferenceCategory app:title="@string/category_preference_ant_recording">
 
         <SwitchPreference

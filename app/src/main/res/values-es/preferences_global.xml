@@ -7,6 +7,7 @@
     <string name="category_preference_switch_ch2">D-Fly Can. 2</string>
     <string name="category_preference_switch_ch3">D-Fly Can. 3</string>
     <string name="category_preference_switch_ch4">D-Fly Can. 4</string>
+    <string name="category_preference_language">Idioma</string>
     <string name="category_preference_ant_recording">Grabación ANT</string>
     <string name="category_preference_fit_recording">Grabación FIT</string>
     <string name="category_preference_battery">Batería</string>
@@ -20,6 +21,7 @@
     <string name="category_preference_secondary_overlay">Superposición secundaria</string>
     <string name="category_preference_graphics">Gráficos</string>
 
+    <string name="title_preference_language">Idioma de la aplicación</string>
     <string name="title_preference_switch_single_press">Pulsación simple</string>
     <string name="title_preference_switch_double_press">Pulsación doble</string>
     <string name="title_preference_switch_hold">Mantener pulsado</string>

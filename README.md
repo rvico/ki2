@@ -99,16 +99,6 @@ Maybe, it might or might not be possible, given that:
 
 Open an issue and I might consider working on it, or feel free to contribute yourself. Gimmick features or submissions that are outside the _scope_ of the project may be rejected.
 
-### Can you add a new language?
-
-Yes, translations are welcome. Currently available: English (default) and Spanish (`values-es`).
-
-1. Copy the files in `app/src/main/res/values` that contain user visible text (`strings.xml`, `preferences_global.xml`, `preferences_device.xml`, `arrays.xml`) into `app/src/main/res/values-<language code>` (e.g. `values-fr`).
-2. Translate only the text. Keep the string names, placeholders (`%1$s`, `%d`) and formatting tags (`<b>`) unchanged.
-3. Skip strings marked `translatable="false"` and the `preference_values_*` arrays, those are internal keys.
-4. To make the language selectable in the app (Settings > General settings > Language), add it to the `preference_titles_language` (native name, e.g. `Français`) and `preference_values_language` (language code, e.g. `fr`) arrays in `values/arrays.xml`, and add the same name to `preference_titles_language` in every other `values-<language code>/arrays.xml`. Without this the language is still used when it matches the system language, but it can't be picked from the selector.
-5. Lint fails the build on missing or extra translations (`MissingTranslation`, `ExtraTranslation`), so new strings must be added to every language.
-
 ### I tried cloning the repo but the build fails on my machine
 
 Yes, this is by design. There is a particular file missing from this repo and unfortunately I cannot add it here.

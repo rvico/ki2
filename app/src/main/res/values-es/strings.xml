@@ -29,9 +29,9 @@
     <string name="text_signal">Señal</string>
     <string name="text_connection_status">Estado de la conexión</string>
     <string name="text_shifting_battery">Batería de cambios</string>
-    <string name="text_switch_batteries">Baterías de los mandos</string>
+    <string name="text_switch_batteries">Baterías mandos</string>
     <string name="text_short_switch_batteries">Mandos</string>
-    <string name="text_switch_battery">Batería del mando</string>
+    <string name="text_switch_battery">Batería mando</string>
     <string name="text_param_switch_battery">Batería %1$s</string>
     <string name="text_param_side_switch">%1$s %2$s</string>
     <string name="text_left">Izquierdo</string>
@@ -48,7 +48,7 @@
     <string name="text_short_mtb_switch">MTB</string>
     <string name="text_short_switch">Bot.</string>
     <string name="text_battery_low">BAJA</string>
-    <string name="text_battery_mid">MEDIA</string>
+    <string name="text_battery_mid">MED</string>
     <string name="text_battery_high">ALTA</string>
     <string name="text_manufacturer">Fabricante</string>
     <string name="text_serial_number">Número de serie</string>
@@ -205,4 +205,7 @@
     <string name="datatype_visual_drivetrain_size_name">Tamaño de transmisión (visual)</string>
     <string name="datatype_visual_bike_battery_description">Vista visual de la batería de la bici con el porcentaje de batería de cambios.</string>
     <string name="datatype_visual_bike_battery_name">Batería de la bici (visual)</string>
+    <string name="text_short_unknown">Sin datos</string>
+    <string name="text_overlay_active">Superposición activa</string>
+    <string name="text_notification_channel_foreground">Servicio en primer plano</string>
 </resources>

@@ -216,4 +216,7 @@
     <string name="datatype_visual_drivetrain_size_name">Drivetrain Size (visual)</string>
     <string name="datatype_visual_bike_battery_description">Visual bike battery view with shifting battery percentage.</string>
     <string name="datatype_visual_bike_battery_name">Bike Battery (visual)</string>
+    <string name="text_short_unknown">Unknown</string>
+    <string name="text_overlay_active">Overlay active</string>
+    <string name="text_notification_channel_foreground">Foreground Service</string>
 </resources>
